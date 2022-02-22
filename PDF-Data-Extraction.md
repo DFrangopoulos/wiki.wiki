@@ -1,7 +1,7 @@
 # Introduction
-Overall PDFs are a collection of objects of different types that usually cross reference each other as outlined in the spec (https://www.adobe.com/content/dam/acom/en/devnet/pdf/pdf_reference_archive/pdf_reference_1-7.pdf). In this mini-article we will focus on 2 areas: 
-- Decompressing "FlateDecode" stream objects 
-- Using Cmaps to convert character codes back to unicode.
+PDFs are a collection of objects of different types that usually cross reference each other as outlined in the spec (https://www.adobe.com/content/dam/acom/en/devnet/pdf/pdf_reference_archive/pdf_reference_1-7.pdf). In this mini-article we will focus on 2 areas: 
+- Decompressing /FlateDecode stream objects 
+- Using /ToUnicode Cmaps to convert character codes back to unicode.
 
 ## /FlateDecode
 A simple example of a FlateDecode compressed object can be seen below:
