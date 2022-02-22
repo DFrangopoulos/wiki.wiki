@@ -17,7 +17,7 @@ The stream data in this case is compressed with zlib, therefore in order access 
 - Extract the data using dd and optionally ghex
 - Decompress the data using pigz
 
-### Data Extraction
+### Stream Extraction
 The stream data starts after the stream keyword and ends before the endstream keyword. It is important to note that between the stream keyword and the actual stream data exist 2 bytes 0x0D 0x0A ( carriage return + new line) which are not part of the data. With ghex it is easy to find the byte offset (actual start of the data stream) and the length of the data stream is given in bytes by the preceeding declaration "Length 298". We can use the dd command to isolate the stream as such ``` dd if=in.pdf of=out.zz bs=1 skip=<offset> count=298```.
 Then we can decompress the data using pigz as such ```pigz -d -z out.zz``` this will remove ```out.zz``` and replace it with decompressed version ```out```.
 
