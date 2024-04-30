@@ -1,4 +1,4 @@
-
+```
          __  __                      _ _
         |  \/  | __ _ _ ____   _____| | |
         | |\/| |/ _` | '__\ \ / / _ \ | |
@@ -146,3 +146,4 @@ bootargs=console=ttyS0,115200 mtdparts=orion_nand:640k(u-boot)ro,16k(u-boot-env)
 
 Environment size: 2897/131068 bytes
 Marvell>> 
+```
